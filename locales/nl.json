@@ -1,0 +1,8 @@
+{
+  "CFBundleDisplayName": "PathPin",
+  "NSLocationWhenInUseUsageDescription": "PathPin gebruikt uw locatie om notities in de buurt te tonen en u terug te leiden naar uw pins. Uw locatie verlaat nooit uw apparaat.",
+  "NSLocationAlwaysAndWhenInUseUsageDescription": "PathPin herinnert u wanneer u in de buurt van een pin aankomt. Geofencing draait op uw apparaat; uw locatie wordt nooit verzonden.",
+  "NSMicrophoneUsageDescription": "PathPin gebruikt de microfoon voor spraakdictee. Audio wordt door het besturingssysteem verwerkt en nooit door PathPin verzonden.",
+  "NSSpeechRecognitionUsageDescription": "PathPin gebruikt spraakherkenning om uw stem in tekst om te zetten.",
+  "NSFaceIDUsageDescription": "PathPin gebruikt Face ID om de app te ontgrendelen."
+}

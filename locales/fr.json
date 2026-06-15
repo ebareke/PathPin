@@ -1,0 +1,8 @@
+{
+  "CFBundleDisplayName": "PathPin",
+  "NSLocationWhenInUseUsageDescription": "PathPin utilise votre position pour afficher les notes à proximité et vous guider vers vos repères. Votre position ne quitte jamais votre appareil.",
+  "NSLocationAlwaysAndWhenInUseUsageDescription": "PathPin vous rappelle lorsque vous arrivez près d'un repère. Le géorepérage s'exécute sur votre appareil; votre position n'est jamais transmise.",
+  "NSMicrophoneUsageDescription": "PathPin utilise le microphone pour la dictée vocale. L'audio est géré par le système d'exploitation et n'est jamais transmis par PathPin.",
+  "NSSpeechRecognitionUsageDescription": "PathPin utilise la reconnaissance vocale pour transformer votre voix en texte.",
+  "NSFaceIDUsageDescription": "PathPin utilise Face ID pour déverrouiller l'application."
+}

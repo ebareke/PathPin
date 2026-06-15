@@ -1,0 +1,8 @@
+{
+  "CFBundleDisplayName": "PathPin",
+  "NSLocationWhenInUseUsageDescription": "PathPin 使用您的位置来显示附近的笔记并引导您返回标记地点。您的位置绝不会离开您的设备。",
+  "NSLocationAlwaysAndWhenInUseUsageDescription": "PathPin 会在您到达标记地点附近时提醒您。地理围栏在您的设备上运行；您的位置绝不会被传输。",
+  "NSMicrophoneUsageDescription": "PathPin 使用麦克风进行语音转笔记。音频由操作系统处理，PathPin 绝不会将其发送到任何地方。",
+  "NSSpeechRecognitionUsageDescription": "PathPin 使用语音识别将您的语音转换为文本。",
+  "NSFaceIDUsageDescription": "PathPin 使用 Face ID 解锁应用。"
+}

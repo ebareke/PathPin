@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local files (not part of the published project)
+CLAUDE.md
+AGENTS.md
+.claude/
+PathPin_Cahier_des_Charges.docx

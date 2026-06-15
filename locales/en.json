@@ -1,0 +1,8 @@
+{
+  "CFBundleDisplayName": "PathPin",
+  "NSLocationWhenInUseUsageDescription": "PathPin uses your location to show notes near you and guide you back to pinned places. Your location never leaves your device.",
+  "NSLocationAlwaysAndWhenInUseUsageDescription": "PathPin reminds you when you arrive near a pinned place. Geofencing runs on your device; your location is never transmitted.",
+  "NSMicrophoneUsageDescription": "PathPin uses the microphone for voice-to-note dictation. Audio is handled by the operating system and never sent anywhere by PathPin.",
+  "NSSpeechRecognitionUsageDescription": "PathPin uses speech recognition to turn your voice into note text.",
+  "NSFaceIDUsageDescription": "PathPin uses Face ID to unlock the app."
+}

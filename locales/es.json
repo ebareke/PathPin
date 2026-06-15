@@ -1,0 +1,8 @@
+{
+  "CFBundleDisplayName": "PathPin",
+  "NSLocationWhenInUseUsageDescription": "PathPin usa su ubicación para mostrar notas cercanas y guiarle de vuelta a sus marcadores. Su ubicación nunca sale de su dispositivo.",
+  "NSLocationAlwaysAndWhenInUseUsageDescription": "PathPin le recuerda cuando llega cerca de un marcador. La geovalla se ejecuta en su dispositivo; su ubicación nunca se transmite.",
+  "NSMicrophoneUsageDescription": "PathPin usa el micrófono para el dictado de voz. El audio lo gestiona el sistema operativo y PathPin nunca lo envía a ningún sitio.",
+  "NSSpeechRecognitionUsageDescription": "PathPin usa el reconocimiento de voz para convertir su voz en texto.",
+  "NSFaceIDUsageDescription": "PathPin usa Face ID para desbloquear la aplicación."
+}
